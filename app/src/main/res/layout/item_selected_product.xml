@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/padding_small"
+    android:layoutDirection="rtl">
+
+    <TextView
+        android:id="@+id/tvRowIndex"
+        android:layout_width="0dp"
+        android:layout_weight="0.8"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="מס'"
+        android:textSize="@dimen/text_size_body"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvSelectedProductSku"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2"
+        android:text="מק״ט"
+        android:textSize="@dimen/text_size_button"
+        android:gravity="center"
+        android:layout_marginEnd="@dimen/margin_tiny"
+        android:textColor="@android:color/black"/>
+
+    <!-- שם מוצר - ללא הגבלת שורות ועם אפקט לחיצה -->
+    <TextView
+        android:id="@+id/tvSelectedProductName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:text="שם מוצר"
+        android:textSize="@dimen/text_size_button"
+        android:gravity="center"
+        android:layout_marginEnd="@dimen/margin_tiny"
+        android:textColor="@android:color/black"
+        android:lineSpacingMultiplier="1.1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground"/>
+
+    <!-- תיאור - ללא הגבלת שורות ועם אפקט לחיצה -->
+    <TextView
+        android:id="@+id/tvSelectedProductDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="תיאור"
+        android:textSize="@dimen/text_size_button"
+        android:gravity="center"
+        android:layout_marginEnd="@dimen/margin_tiny"
+        android:textColor="@android:color/black"
+        android:lineSpacingMultiplier="1.1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground"/>
+
+    <TextView
+        android:id="@+id/tvSelectedProductQuantity"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="1"
+        android:textSize="@dimen/text_size_body"
+        android:gravity="center"
+        android:textColor="@android:color/black" />
+
+</LinearLayout>

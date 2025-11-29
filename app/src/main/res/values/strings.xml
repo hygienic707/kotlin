@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">היגייניק - מערכת הזמנות</string>
+    <string name="app_description">מערכת מקצועית לניהול מוצרים והזמנות עם הצעות מחיר</string>
+    <string name="app_short_description">ניהול מוצרים והזמנות מקצועי</string>
+
+    <!-- תיאורים למסכים -->
+    <string name="main_screen_title">מסך ראשי</string>
+    <string name="products_screen_title">רשימת מוצרים</string>
+    <string name="selected_products_title">מוצרים להזמנה</string>
+    <string name="quote_history_title">היסטוריית הצעות</string>
+
+    <!-- הודעות למשתמש -->
+    <string name="loading">טוען...</string>
+    <string name="error_general">אירעה שגיאה כללית</string>
+    <string name="success_general">הפעולה בוצעה בהצלחה</string>
+
+    <!-- תיאורים לחנות -->
+    <string name="store_description">אפליקציה מקצועית לעסקים לניהול קטלוג מוצרים, לקוחות והזמנות. כוללת ייבוא מקבצי Excel, יצירת הצעות מחיר ויצוא PDF.</string>
+    <string name="store_keywords">הזמנות, מוצרים, לקוחות, הצעות מחיר, PDF, Excel, ניהול עסק</string>
+</resources>

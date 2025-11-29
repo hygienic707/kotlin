@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/padding_large"
+    android:layoutDirection="rtl">
+
+    <!-- כותרת -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🚀 ברוך הבא!"
+        android:textSize="@dimen/text_size_title"
+        android:textStyle="bold"
+        android:textColor="#1976D2"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_small" />
+
+    <!-- הסבר -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="הזן את קוד ההתקנה שקיבלת מהיגייניק"
+        android:textSize="@dimen/text_size_body"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large" />
+
+    <!-- שדה הזנת קוד -->
+    <EditText
+        android:id="@+id/etSetupCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="קוד התקנה (8 תווים)"
+        android:textSize="@dimen/text_size_body"
+        android:inputType="textCapCharacters"
+        android:maxLength="8"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:layout_marginBottom="@dimen/margin_small"
+        android:padding="@dimen/padding_medium"
+        android:background="@drawable/input_background" />
+
+    <!-- הודעת שגיאה -->
+    <TextView
+        android:id="@+id/tvErrorMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#F44336"
+        android:textSize="@dimen/text_size_button"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <!-- מחוון טעינה -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <!-- הוראות נוספות -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:padding="@dimen/padding_medium"
+        android:layout_marginTop="@dimen/margin_medium">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 לא קיבלת קוד?"
+            android:textStyle="bold"
+            android:textSize="@dimen/text_size_button"
+            android:textColor="#333333"
+            android:layout_marginBottom="@dimen/margin_tiny" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="פנה למנהל המערכת לקבלת קוד התקנה אישי"
+            android:textSize="@dimen/text_size_button"
+            android:textColor="#666666" />
+    </LinearLayout>
+
+    <!-- הפרדה -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginTop="@dimen/margin_medium"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <!-- הנחיות למצב אורח -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🆓 רוצה רק להתרשם?"
+        android:textStyle="bold"
+        android:textSize="@dimen/text_size_body"
+        android:textColor="#4CAF50"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_tiny" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="לחץ על 'כניסת אורח' למטה"
+        android:textSize="@dimen/text_size_button"
+        android:textColor="#666666"
+        android:gravity="center" />
+
+</LinearLayout>

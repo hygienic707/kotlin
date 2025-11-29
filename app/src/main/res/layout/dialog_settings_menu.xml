@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:layoutDirection="rtl"
+    android:padding="0dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#1976D2"
+        android:padding="@dimen/padding_medium"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="@dimen/icon_size_medium"
+            android:layout_height="@dimen/icon_size_medium"
+            android:src="@android:drawable/ic_menu_preferences"
+            android:layout_marginEnd="@dimen/margin_small"
+            android:alpha="0.9"
+            app:tint="@android:color/white" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="הגדרות"
+            android:textSize="@dimen/text_size_header"
+            android:textStyle="bold"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+    <!-- Menu Items Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white">
+
+        <!-- Download From Cloud -->
+        <LinearLayout
+            android:id="@+id/menuDownloadFromCloud"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_upload_you_tube"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#4CAF50" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🌐 הורד קטלוג מהענן"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#333333"
+                android:gravity="start|center_vertical" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_small"
+                android:layout_height="@dimen/icon_size_small"
+                android:src="@android:drawable/ic_menu_more"
+                android:alpha="0.5"
+                app:tint="#666666" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginStart="56dp" />
+
+
+
+
+
+        <!-- Refresh My Favorites -->
+        <LinearLayout
+            android:id="@+id/menuRefreshMyFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_rotate"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#2196F3" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔄 רענן את המועדפים שלי"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#333333"
+                android:gravity="start|center_vertical" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_small"
+                android:layout_height="@dimen/icon_size_small"
+                android:src="@android:drawable/ic_menu_more"
+                android:alpha="0.5"
+                app:tint="#666666" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginStart="56dp" />
+
+        <!-- Download Favorites by Serial - הוסר כי לא רלוונטי -->
+
+        <!-- Edit Client -->
+        <LinearLayout
+            android:id="@+id/menuEditClient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_edit"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#1976D2" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="✏️ ערוך פרטים אישיים"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#333333"
+                android:gravity="start|center_vertical" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_small"
+                android:layout_height="@dimen/icon_size_small"
+                android:src="@android:drawable/ic_menu_more"
+                android:alpha="0.5"
+                app:tint="#666666" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginStart="56dp" />
+
+        <!-- Admin Panel -->
+        <LinearLayout
+            android:id="@+id/menuAdminPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_manage"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#FF5722" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔧 פאנל מנהל"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#333333"
+                android:gravity="start|center_vertical" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_small"
+                android:layout_height="@dimen/icon_size_small"
+                android:src="@android:drawable/ic_menu_more"
+                android:alpha="0.5"
+                app:tint="#666666" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginStart="56dp" />
+
+        <!-- About App -->
+        <LinearLayout
+            android:id="@+id/menuAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_info_details"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#1976D2" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="אודות האפליקציה"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#333333"
+                android:gravity="start|center_vertical" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_small"
+                android:layout_height="@dimen/icon_size_small"
+                android:src="@android:drawable/ic_menu_more"
+                android:alpha="0.5"
+                app:tint="#666666" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="#F5F5F5" />
+
+        <!-- Cancel -->
+        <LinearLayout
+            android:id="@+id/menuCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_medium"
+            android:gravity="center_vertical"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:layout_marginEnd="@dimen/margin_medium"
+                android:alpha="0.7"
+                app:tint="#F44336" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="❌ סגור תפריט"
+                android:textSize="@dimen/text_size_body"
+                android:textColor="#F44336"
+                android:gravity="start|center_vertical" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:layoutDirection="rtl"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_medium">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/admin_header_bg"
+            android:padding="@dimen/padding_large"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:gravity="center_vertical"
+            android:elevation="@dimen/elevation_medium">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_manage"
+                android:layout_marginEnd="@dimen/margin_medium"
+                app:tint="#FFFFFF" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔧 פאנל מנהל"
+                    android:textSize="@dimen/text_size_title"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ניהול לקוחות ומערכת"
+                    android:textSize="@dimen/text_size_button"
+                    android:textColor="#E0E0E0"
+                    android:layout_marginTop="@dimen/margin_tiny" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Client Management Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👥 ניהול לקוחות"
+            android:textSize="@dimen/text_size_header"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="@dimen/margin_small" />
+
+        <Button
+            android:id="@+id/btnManageClients"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="👥 נהל לקוחות ומועדפים"
+            android:textSize="@dimen/text_size_body"
+            android:textStyle="bold"
+            android:background="@drawable/admin_button_primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="@dimen/margin_medium"
+            android:elevation="@dimen/elevation_small" />
+
+        <Button
+            android:id="@+id/btnShowSetupCodes"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="🔑 הצג קודי התקנה"
+            android:textSize="@dimen/text_size_body"
+            android:textStyle="bold"
+            android:background="@drawable/admin_button_info"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="@dimen/margin_medium"
+            android:elevation="@dimen/elevation_small" />
+        <!-- Data Management Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📄 ניהול נתונים"
+            android:textSize="@dimen/text_size_header"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginBottom="@dimen/margin_small" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/margin_small">
+
+            <Button
+                android:id="@+id/btnExportSettings"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:text="📤 ייצא\nהגדרות"
+                android:textSize="@dimen/text_size_button"
+                android:textStyle="bold"
+                android:background="@drawable/admin_button_success"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:elevation="@dimen/elevation_small" />
+
+            <Button
+                android:id="@+id/btnImportSettings"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:text="📥 ייבא\nהגדרות"
+                android:textSize="@dimen/text_size_button"
+                android:textStyle="bold"
+                android:background="@drawable/admin_button_info"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="@dimen/margin_small"
+                android:elevation="@dimen/elevation_small" />
+        </LinearLayout>
+
+        <!-- Catalog Management Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📦 ניהול קטלוג"
+            android:textSize="@dimen/text_size_header"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginBottom="@dimen/margin_small" />
+
+        <Button
+            android:id="@+id/btnManageCatalog"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="📦 נהל קטלוג מוצרים"
+            android:textSize="@dimen/text_size_body"
+            android:textStyle="bold"
+            android:background="@drawable/admin_button_warning"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="@dimen/margin_medium"
+            android:elevation="@dimen/elevation_small" />
+
+        <!-- Statistics Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 מידע ודוחות"
+            android:textSize="@dimen/text_size_header"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginBottom="@dimen/margin_small" />
+
+        <Button
+            android:id="@+id/btnStatistics"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="📊 צפה בסטטיסטיקות"
+            android:textSize="@dimen/text_size_body"
+            android:textStyle="bold"
+            android:background="@drawable/admin_button_secondary"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:elevation="@dimen/elevation_small" />
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Exit Section -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="@dimen/margin_medium" />
+
+        <Button
+            android:id="@+id/btnExitAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="🚪 יציאה מפאנל מנהל"
+            android:textSize="@dimen/text_size_body"
+            android:background="@drawable/admin_button_exit"
+            android:textColor="#666666"
+            android:elevation="1dp" />
+
+    </LinearLayout>
+</ScrollView>

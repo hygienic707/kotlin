@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="@dimen/padding_small"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:gravity="center_vertical"
+    android:background="@android:color/transparent">
+
+    <!-- עמודת מספר -->
+    <TextView
+        android:id="@+id/tvIndex"
+        android:layout_width="0dp"
+        android:layout_weight="1.2"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/text_size_body"
+        android:background="@drawable/column_background"
+        android:padding="@dimen/padding_tiny"
+        android:singleLine="true"
+        android:ellipsize="none" />
+
+    <!-- עמודת שם המוצר - ללא הגבלת שורות ועם רקע לחיץ -->
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="4"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/text_size_body"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/column_background"
+        android:padding="@dimen/padding_small"
+        android:lineSpacingMultiplier="1.1"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+    <!-- מפריד אנכי -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="#E0E0E0"
+        android:layout_marginStart="@dimen/margin_tiny"
+        android:layout_marginEnd="@dimen/margin_tiny" />
+
+    <!-- עמודת תיאור - ללא הגבלת שורות ועם רקע לחיץ -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_weight="3"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/text_size_body"
+        android:gravity="center"
+        android:background="@drawable/column_background"
+        android:padding="@dimen/padding_small"
+        android:lineSpacingMultiplier="1.1"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+
+    <!-- מפריד אנכי -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="#E0E0E0"
+        android:layout_marginStart="@dimen/margin_tiny"
+        android:layout_marginEnd="@dimen/margin_tiny" />
+
+    <!-- עמודת כוכבית עם כמות -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/column_background"
+        android:padding="@dimen/padding_small">
+
+        <ImageView
+            android:id="@+id/ivFavorite"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:padding="4dp"
+            android:src="@drawable/ic_star_border"
+            android:contentDescription="סמן כמועדף"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/tvQuantityBadge"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="-2dp"
+            android:layout_marginEnd="-2dp"
+            android:background="@drawable/quantity_badge_background"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>
